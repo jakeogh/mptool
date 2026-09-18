@@ -8,7 +8,6 @@ from typing import BinaryIO
 
 import msgpack
 from eprint import eprint
-from globalverbose import gvd
 
 
 # assumes unmp(single_type=True)
@@ -38,7 +37,7 @@ def _output(
     file_handle_encoding: None | str,
     verbose: bool = False,
 ) -> None:
-    if gvd:
+    if verbose:
         try:
             length = len(arg)
         except TypeError:
@@ -75,7 +74,7 @@ def _output(
 
     message = msgpack.packb(arg)
 
-    if gvd:
+    if verbose:
         eprint(f"{repr(message)=}")
 
     file_handle.write(message)
