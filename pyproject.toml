@@ -4,14 +4,14 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mptool"
-version = "1!0.0.1798511138"
+version = "1!0.0.1798517684"
 description = "messagepack functions for typed CLI IPC"
 authors = [
     { name = "Justin Keogh", email = "github.com@v6y.net" },
 ]
 dependencies = [
     "msgpack",
-    "epprint @ git+https://github.com/jakeogh/epprint@e124af927d7b7b82d2947b5c51f5c42860ac123f",
+    "eprint @ git+https://github.com/jakeogh/eprint@9bab85ad76591b2d491a08b29b6b541918bb5453",
 ]
 license = "ISC"
 requires-python = ">=3.11"
